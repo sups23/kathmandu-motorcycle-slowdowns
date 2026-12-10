@@ -1,5 +1,7 @@
 # Data and analysis
 
+The route definition, analysis scripts and retained summaries are also available in the [project repository on GitHub](https://github.com/sups23/kathmandu-motorcycle-slowdowns).
+
 | File or collection | Contents |
 |---|---|
 | [Fixed route definition](../trip_coords.json) | JSON geometry and stored boundary chainages for the 7,512 m study corridor. See [Appendix A](../docs/thesis/chapters/appendix_a.md). |
@@ -13,7 +15,7 @@ The synthetic records demonstrate the method. The study does not estimate observ
 
 ## Simulation download and checksums
 
-For a full simulation rerun, obtain the authorised copy of `roadlog-corridor-64-final.zip` and place it in `main-study-data/` alongside its report and provenance. Add the release or data repository URL here when it is available. Keep the archive as a download outside ordinary Git history.
+For a full simulation rerun, download `roadlog-corridor-64-final.zip` from the [simulation dataset release, v1.0.0](https://github.com/sups23/kathmandu-motorcycle-slowdowns/releases/tag/simulation-v1.0.0). Place the ZIP in `main-study-data/` alongside its report and provenance. Use the SHA-256 below to verify the download.
 
 | File | SHA-256 |
 |---|---|

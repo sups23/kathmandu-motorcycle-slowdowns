@@ -26,6 +26,8 @@ See the [exploratory findings](exploratory/README.md) for paired travel times, d
 
 ## Outputs and reproduction
 
+Download `roadlog-corridor-64-final.zip` from the [simulation dataset release, v1.0.0](https://github.com/sups23/kathmandu-motorcycle-slowdowns/releases/tag/simulation-v1.0.0) and place it in `main-study-data/` alongside its report and provenance.
+
 From the repository root, run `python main-study-data/analysis/simulation/run.py` with Python 3.11 or later. It streams the ZIP, verifies its SHA-256 against the report, reconciles stream totals and verifies command and episode linkage counts. No external dependencies are needed.
 
 | Output | Contents |

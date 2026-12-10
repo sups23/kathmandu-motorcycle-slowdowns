@@ -1,7 +1,8 @@
 /.obsidian/
 /.trash/
 /export/
-/output/
+/output/*
+!/output/thesis.pdf
 /docs/thesis/verify.py
 /docs/thesis/graphics/thesis-keywords-frequencies.csv
 /docs/thesis/graphics/thesis-keywords-provenance.json

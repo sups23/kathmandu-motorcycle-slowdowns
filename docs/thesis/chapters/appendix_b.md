@@ -60,7 +60,9 @@ Attribution is the intended live [spoken cause]{.rider-attribution}. Original re
 
 ## Simulation archive and execution
 
-The archive is `main-study-data/roadlog-corridor-64-final.zip` (SHA-256: `d4ce32e216c15312a25be6e66c90ae66f4755dba37ee33e184279a9c28501a74`). Its report and provenance files accompany it. Both legs of each simulated session used the same period, with speed factors of 1.00 off peak, 0.95 in the morning and 0.92 in the evening. The [supplementary instrument and analysis documentation](../../supplementary/instrument-and-analysis.md#simulation-archive-and-execution) gives reproduction commands, file references and additional scenario diagnostics.
+The archive is `main-study-data/roadlog-corridor-64-final.zip` (SHA-256: `d4ce32e216c15312a25be6e66c90ae66f4755dba37ee33e184279a9c28501a74`). The ZIP, report and provenance files are available from the [simulation dataset release, v1.0.0](https://github.com/sups23/kathmandu-motorcycle-slowdowns/releases/tag/simulation-v1.0.0). Both legs of each simulated session used the same period, with speed factors of 1.00 off peak, 0.95 in the morning and 0.92 in the evening. The [supplementary instrument and analysis documentation](../../supplementary/instrument-and-analysis.md#simulation-archive-and-execution) gives reproduction commands, file references and additional scenario diagnostics.
+
+The analysis scripts, fixed route definition and derived results are available in the [project repository on GitHub](https://github.com/sups23/kathmandu-motorcycle-slowdowns).
 
 ## Historical spatial H1 procedure: coverage screen and proposed resampling test
 

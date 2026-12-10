@@ -67,7 +67,7 @@ Select the latest preceding qualifying onset within three seconds of recognition
 
 The generator assigned speed factors of 1.00 off peak, 0.95 in the morning and 0.92 in the evening. The same session period applied to both legs. These are generation settings.
 
-The generated archive is `main-study-data/roadlog-corridor-64-final.zip`. Its SHA-256 is `d4ce32e216c15312a25be6e66c90ae66f4755dba37ee33e184279a9c28501a74`. Retain the adjacent `.report.json` and `.provenance.json` files and the fixed `trip_coords.json` route input. From the repository root, use Python 3.11 or later:
+Download `roadlog-corridor-64-final.zip` from the [simulation dataset release, v1.0.0](https://github.com/sups23/kathmandu-motorcycle-slowdowns/releases/tag/simulation-v1.0.0) and place it in `main-study-data/`. Its SHA-256 is `d4ce32e216c15312a25be6e66c90ae66f4755dba37ee33e184279a9c28501a74`. Retain the adjacent `.report.json` and `.provenance.json` files and the fixed `trip_coords.json` route input. Use Python 3.11 or later and run the following commands from the repository root.
 
 ```sh
 python3 main-study-data/analysis/simulation/run.py
