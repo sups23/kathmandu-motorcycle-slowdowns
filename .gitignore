@@ -1,0 +1,24 @@
+/.obsidian/
+/.trash/
+/export/
+/output/
+/docs/thesis/verify.py
+/docs/thesis/graphics/thesis-keywords-frequencies.csv
+/docs/thesis/graphics/thesis-keywords-provenance.json
+
+# Keep the synthetic archive and the restricted pilot material outside Git.
+/main-study-data/*.zip
+/pilot-data/
+/roadlog-*/
+/Ethical Approval.pdf
+*.m4a
+*.wav
+*.mp3
+*.aac
+*.ogg
+transcript.txt
+
+.DS_Store
+__pycache__/
+*.py[cod]
+~$*.docx

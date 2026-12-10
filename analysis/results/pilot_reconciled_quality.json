@@ -1,0 +1,64 @@
+{
+  "analysis": "GPS quality audit",
+  "route_file": "trip_coords.json",
+  "route_distance_m": 7512.0,
+  "eligible_provider": "gps",
+  "accuracy_limit_m": 25.0,
+  "implied_speed_jump_limit_kmh": 100.0,
+  "trips": [
+    {
+      "trip_id": 12,
+      "location_rows": 2016,
+      "provider_counts": {
+        "gps": 1918,
+        "network": 98
+      },
+      "eligible_gps_rows": 1736,
+      "gps_accuracy_limit_m": 25.0,
+      "gps_distance_m": 7958.55,
+      "all_provider_distance_m": 46039.63,
+      "distance_ratio_all_to_gps": 5.785,
+      "start_endpoint_error_m": 4.06,
+      "end_endpoint_error_m": 27.27,
+      "maximum_step_m": 13.49,
+      "maximum_implied_speed_kmh": 48.55,
+      "implied_speed_jumps_over_limit": 0,
+      "off_route_median_m": 3.2,
+      "off_route_maximum_m": 11.72,
+      "off_route_over_50m": 0,
+      "median_interval_s": 1.0,
+      "p95_interval_s": 1.0,
+      "maximum_interval_s": 1.0,
+      "intervals_over_5s": 0,
+      "source_time_duplicates": 0,
+      "source_time_backwards": 0
+    },
+    {
+      "trip_id": 13,
+      "location_rows": 1193,
+      "provider_counts": {
+        "gps": 1139,
+        "network": 54
+      },
+      "eligible_gps_rows": 1136,
+      "gps_accuracy_limit_m": 25.0,
+      "gps_distance_m": 7465.95,
+      "all_provider_distance_m": 9366.95,
+      "distance_ratio_all_to_gps": 1.255,
+      "start_endpoint_error_m": 19.55,
+      "end_endpoint_error_m": 6.17,
+      "maximum_step_m": 40.13,
+      "maximum_implied_speed_kmh": 48.23,
+      "implied_speed_jumps_over_limit": 0,
+      "off_route_median_m": 1.36,
+      "off_route_maximum_m": 9.06,
+      "off_route_over_50m": 0,
+      "median_interval_s": 1.0,
+      "p95_interval_s": 1.0,
+      "maximum_interval_s": 4.0,
+      "intervals_over_5s": 0,
+      "source_time_duplicates": 0,
+      "source_time_backwards": 0
+    }
+  ]
+}
