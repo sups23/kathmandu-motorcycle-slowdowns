@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="425.19685pt" height="201.6pt" viewBox="0 0 425.19685 201.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 201.6 
+L 425.19685 201.6 
+L 425.19685 0 
+L 0 0 
+z
+" style="fill: #f3f1ec"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 14.847874 199.309629 
+L 410.348976 199.309629 
+L 410.348976 46.224 
+L 14.847874 46.224 
+z
+" style="fill: #e8f4fb"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 212.598425 87.57504 
+L 212.598425 97.73568 
+" clip-path="url(#p8a9d82047c)" style="fill: none; stroke: #485d6c; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 106.979528 97.73568 
+L 318.217323 97.73568 
+" clip-path="url(#p8a9d82047c)" style="fill: none; stroke: #485d6c; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #192f3f" x="212.598425" y="70.1568" transform="rotate(-0 212.598425 70.1568)">2,621</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #192f3f" x="212.598425" y="83.22048" transform="rotate(-0 212.598425 83.22048)">Located commands</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #192f3f" x="106.979528" y="126.76608" transform="rotate(-0 106.979528 126.76608)">357</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #192f3f" x="106.979528" y="139.82976" transform="rotate(-0 106.979528 139.82976)">Linked commands</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #192f3f" x="318.217323" y="126.76608" transform="rotate(-0 318.217323 126.76608)">2,264</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #192f3f" x="318.217323" y="139.82976" transform="rotate(-0 318.217323 139.82976)">Unlinked commands</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #192f3f" x="106.979528" y="181.92384" transform="rotate(-0 106.979528 181.92384)">281</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #192f3f" x="106.979528" y="194.98752" transform="rotate(-0 106.979528 194.98752)">Distinct linked episodes</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #485d6c" transform="translate(252.006854 165.315299)">Labels and locations retained</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #485d6c" transform="translate(277.865682 176.11776)">Delay unavailable</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 106.979528 99.735418 
+Q 106.979528 104.26661 106.979528 107.456161 
+" style="fill: none; stroke: #485d6c; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 108.779528 103.856161 
+L 106.979528 107.456161 
+L 105.179528 103.856161 
+z
+" style="fill: #485d6c; stroke: #485d6c; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 318.217323 99.735418 
+Q 318.217323 104.26661 318.217323 107.456161 
+" style="fill: none; stroke: #485d6c; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 320.017323 103.856161 
+L 318.217323 107.456161 
+L 316.417323 103.856161 
+z
+" style="fill: #485d6c; stroke: #485d6c; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 106.979528 147.639831 
+Q 106.979528 155.074193 106.979528 161.166914 
+" style="fill: none; stroke: #485d6c; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 108.779528 157.566914 
+L 106.979528 161.166914 
+L 105.179528 157.566914 
+z
+" style="fill: #485d6c; stroke: #485d6c; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #192f3f" x="17.007874" y="25.717969" transform="rotate(-0 17.007874 25.717969)">From commands to linked episodes</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #485d6c" x="17.007874" y="44.317969" transform="rotate(-0 17.007874 44.317969)">Simulation  |  64 traversals under the primary rules</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8a9d82047c">
+   <rect x="17.007874" y="48.384" width="391.181102" height="145.152"/>
+  </clipPath>
+ </defs>
+</svg>

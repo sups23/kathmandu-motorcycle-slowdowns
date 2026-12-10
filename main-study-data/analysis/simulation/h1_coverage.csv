@@ -1,0 +1,23 @@
+direction,segment,eligible_days,eligible_traversals,presence,excluded_traversals,assessment
+A_TO_B,1,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference
+A_TO_B,2,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference
+A_TO_B,3,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference
+A_TO_B,4,15,32,29,0,NOT_EVALUATED: generated days do not establish independence for field inference
+A_TO_B,5,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference
+A_TO_B,6,15,32,30,0,NOT_EVALUATED: generated days do not establish independence for field inference
+A_TO_B,7,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference
+A_TO_B,8,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference
+A_TO_B,9,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference
+A_TO_B,10,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference
+A_TO_B,11,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference
+B_TO_A,1,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference
+B_TO_A,2,15,32,24,0,NOT_EVALUATED: generated days do not establish independence for field inference
+B_TO_A,3,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference
+B_TO_A,4,15,32,28,0,NOT_EVALUATED: generated days do not establish independence for field inference
+B_TO_A,5,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference
+B_TO_A,6,15,32,31,0,NOT_EVALUATED: generated days do not establish independence for field inference
+B_TO_A,7,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference
+B_TO_A,8,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference
+B_TO_A,9,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference
+B_TO_A,10,15,32,11,0,NOT_EVALUATED: generated days do not establish independence for field inference
+B_TO_A,11,15,32,32,0,NOT_EVALUATED: generated days do not establish independence for field inference

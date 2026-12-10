@@ -1,0 +1,64 @@
+{
+  "renderer": "Matplotlib 3.11.2",
+  "manuscript_width_cm": 15,
+  "png_dpi": 600,
+  "scope": "Aggregate real pilot quality and separately labelled simulation outputs",
+  "sources": [
+    {
+      "path": "analysis/results/pilot_reconciled_quality.json",
+      "sha256": "165400680228f536422402d0751bb9e214feed69740ef9e574c4e2b4002233a7"
+    },
+    {
+      "path": "main-study-data/analysis/simulation/cause_frequency.csv",
+      "sha256": "f164cc3c2b6e67650bdf0872f483e6b114caeb25b3ec46889173901185dee594"
+    },
+    {
+      "path": "main-study-data/analysis/simulation/commands.csv",
+      "sha256": "946695d27b2c2391441f6e07395a6390bf656ad1609a48509c6ad0423a9663cd"
+    },
+    {
+      "path": "main-study-data/analysis/simulation/episode_sensitivity.csv",
+      "sha256": "d457fc6c097bfcc33d7ca0fefa545b09a196b3cbd05feaf64b3e33ff5cd83405"
+    },
+    {
+      "path": "main-study-data/analysis/simulation/episodes.csv",
+      "sha256": "0547698d85a2535a9ee578775bc9bcad162b7f1453cb059bf90764d63e0dca70"
+    },
+    {
+      "path": "main-study-data/analysis/simulation/exploratory/delay_concentration.csv",
+      "sha256": "246fcbc7cc92c3d6150c058fbdce9eefaeb560ad7a62a7f1437093d75babc4cd"
+    },
+    {
+      "path": "main-study-data/analysis/simulation/exploratory/delay_rank.csv",
+      "sha256": "2597f461de63e04a2d047fa140b8dd2221840ebcfda457cccbdeb0fcfe4df582"
+    },
+    {
+      "path": "main-study-data/analysis/simulation/exploratory/paired_sessions.csv",
+      "sha256": "61149b483bf29512e7ddca175959559cdc2cee8bb1f1a53a1b768617d6d74ab2"
+    },
+    {
+      "path": "main-study-data/analysis/simulation/exploratory/paired_summary.csv",
+      "sha256": "9a510489a8ed13ab680104a14f8c3e057f117787553b14ac706406bb5b194c0c"
+    },
+    {
+      "path": "main-study-data/analysis/simulation/exploratory/scenario_stability.csv",
+      "sha256": "7ce71028cb7c412e025a80c65fa548e0e619d27adc3418ba25f9f798519aa411"
+    },
+    {
+      "path": "main-study-data/analysis/simulation/exploratory/stopped_time_delay.csv",
+      "sha256": "b6bb5b18647996f36dd5815e3fb502b39ebbbbda0fab74cc3a67a3510dfb01a5"
+    },
+    {
+      "path": "main-study-data/analysis/simulation/marker_persistence.csv",
+      "sha256": "4aaff44ff3ec3e74b9a10b9b922c5ff2090354deb48ffaa6552b994ff68984c6"
+    },
+    {
+      "path": "main-study-data/analysis/simulation/segment_delay.csv",
+      "sha256": "5944e3c6533aa2b3d4d69eb22361408ce0c22b8add5b4947e1106e4f8c5be706"
+    },
+    {
+      "path": "trip_coords.json",
+      "sha256": "b6171fe73d4de9071001f5af039c0036d7e088c3239e82d9a20c6298d099efd3"
+    }
+  ]
+}
