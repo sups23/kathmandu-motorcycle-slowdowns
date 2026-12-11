@@ -81,7 +81,7 @@ During the pilot, the recogniser could pick up a cause word in ordinary speech. 
 
 The reported microphone trials progressed from unsatisfactory earbud capture to a `TX F112` microphone inside the helmet, then to the microphone clipped to the vest near the chest. Helmet capture was reported as excessively sharp or loud and unclear. These experiences explained the adopted chest placement without establishing a measured improvement in recognition or safety. The phone separately moved from pocket carriage to a handlebar holder that maintained portrait orientation. This provided a defined mounting arrangement rather than evidence of improved sensor accuracy. Wind and road noise still affected speech capture, and the rider recalled delaying or omitting commands. The frequency of these difficulties was not measured. Figure 5.5 shows both equipment changes, although their relative timing was undocumented.
 
-![Voice reporting progressed from earbud trials to a TX F112 inside the helmet and then on the vest. A separate row shows the phone moving from a pocket to a portrait handlebar mount. The relative timing was undocumented.](../../../media/graphics/pilot-equipment-development-tracks.png){#fig-protocol-development-sequence}
+![Voice reporting progressed from earbud trials to a TX F112 inside the helmet and then on the vest. A separate row shows the phone moving from a pocket to a portrait handlebar mount. The relative timing was undocumented.](../../../media/graphics/pilot-equipment-development-tracks-v3.png){#fig-protocol-development-sequence}
 
 *Figure 5.5. Changes to pilot equipment. The researcher reported trials of earbuds and a helmet microphone before adopting the vest microphone. The phone moved from pocket carriage to a portrait handlebar mount. The timing of that change relative to the microphone trials was undocumented. Source: AI assisted illustration based on the researcher’s account.*
 
@@ -97,7 +97,7 @@ The retained pilot analysis recorded `log speed breaker` mapped to `ROUGH`, wher
 | Controlled audio failure | A deliberately induced audio processing failure appeared in the inventory, trip quality and audit records while other streams continued. This demonstrated handling of that failure path, not its frequency during ordinary travel |
 | Preparation timeout | A separate controlled timeout left a recoverable trip and an exported audit record. This supported that particular recovery behaviour rather than every possible interruption |
 
-These checks could not be pooled into one overall accuracy or reliability claim. The background procedure did not independently validate the controlled failure paths, and successful GPS continuity did not establish correct command recognition. [[appendix_b#Pilot check register|Appendix B]] preserves the original identifiers, procedures and limits; the Findings chapter presents the aggregate integrity and GPS findings.
+[[appendix_b#Pilot check register|Appendix B]] gives the original identifiers, procedures and limits for each check. The Findings chapter interprets the archive integrity and GPS results.
 
 ## When was the working protocol consolidated?
 
@@ -136,3 +136,7 @@ The archive contains 32 paired sessions across 15 simulated dates, 23 October to
 ## Reading the linked records
 
 For an eligible journey the first output is a list of intentional reports, each with its own label. A nearby usable position lets the analyst place the marker on the route. A further check asks whether a sustained change in movement began close enough in time to associate the two records. Suppose a slow stretch took 30 seconds and the expected time over the same distance at the reference speed was 20 seconds. The estimated extra time is ten seconds. If two reports link to that stretch, the extra time enters the total once. If neither can be linked, they can still describe what was reported. Appendix B gives the calculations and timing rules used for these decisions.
+
+## Supervisor feedback and revision
+
+Supervisor feedback informed the formatting of the thesis, the use of the keyword word cloud and the choice of graphics to explain the method and findings. The researcher revised the order of topics and moved material to the chapter where readers first need it. For example, Figure 3.1 accompanies the choice of functional segments in Methodology, while Integration explains how those segments were used to locate reports. The submitted version incorporates these revisions.

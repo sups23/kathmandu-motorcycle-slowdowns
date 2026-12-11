@@ -30,4 +30,4 @@ A planner investigating delays on the Bojepokhari to Shiva Chowk corridor may wa
 
 *Figure 1.2. Movement and rider reports. The smartphone records movement alongside the rider's [spoken explanation]{.rider-attribution}. Source: AI assisted illustration prepared for this thesis.*
 
-In 11 of the 32 simulated round trips, the leg that took longer had less total estimated delay associated with reported interruptions.
+In 11 of the 32 simulated round trips, the leg that took longer had less total estimated delay associated with reported interruptions. Journey time covers the whole passage, while the episode measure adds estimated extra time only during slowdowns linked to reports.

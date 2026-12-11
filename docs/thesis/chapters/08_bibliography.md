@@ -1,7 +1,3 @@
----
-nocite: '@*'
----
-
 # Bibliography {#bibliography}
 
 ::: {#refs}

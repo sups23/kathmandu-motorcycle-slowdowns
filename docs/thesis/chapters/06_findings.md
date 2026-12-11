@@ -82,7 +82,9 @@ A stricter definition of slowing gave 188 linked episodes and a looser one gave 
 
 ### Assessment of H1
 
-**H1 received qualified support.** The pilot retained [movement]{.movement-record} and [command records]{.rider-attribution}, and two audited GPS traces supported the continuity check. The simulation demonstrated how to count labels, compare recurrence and estimate delay where movement evidence supported an episode. Field reporting completeness, recognition accuracy and any advantage in efficiency over another method remain unmeasured. The separate historical spatial test was not run. Appendix B distinguishes its coverage check from the hypothesis assessed here.
+**H1 received qualified support.** One rider collected [movement]{.movement-record} and [command records]{.rider-attribution} during the pilot. Both audited traversals passed the GPS continuity check. Recognition accuracy, reporting completeness and comparative collection efficiency remained unmeasured.
+
+The simulated journeys showed how the records could support cause counts, comparisons of recurrence and delay estimates for linked slowdowns. The stricter, primary and looser rules produced 188, 281 and 417 distinct linked episodes respectively on the same journeys. The choice of slowdown rule affects how many episodes enter the delay analysis. The generated traversals also underwent the historical spatial coverage check documented in Appendix B. The proposed resampling test was not run.
 
 ## Ethical Findings (RQ2)
 
@@ -132,9 +134,9 @@ The thesis preserves the historical mapping and discloses the discrepancy in the
 
 ### Whose time does the study count as delay?
 
-The delay estimate describes additional time experienced by the study motorcycle. During the same interval, a passenger may be boarding a bus or a pedestrian may be crossing at a signal. Their access, waiting time and safety were outside the measurement. A `BUS` report describes a type of encounter and identifies no individual operator. A `SIGNAL` report can arise while a signal is working exactly as intended.
+The delay estimate describes extra time spent travelling on the study motorcycle. That time has an opportunity cost for the rider because it could have been spent on another activity [@lindsey2023, pp. 17, 22]. During the same interval, a passenger may be boarding a bus or a pedestrian may be crossing at a signal. Their access, waiting time and safety were outside the measurement. A `BUS` report describes a type of encounter and identifies no individual operator. A `SIGNAL` report can arise while a signal is working exactly as intended.
 
-This distinction matters even if the rider’s report and the delay estimate are both accurate. Moving a bus stop might save a motorcyclist time while making the service harder for passengers to reach. A decision about the stop would also need evidence from the people who use it.
+Moving a bus stop might save a motorcyclist time while making the service harder for passengers to reach. Assessing that change would also require evidence about passenger access and the safety of people walking to and from the stop.
 
 ### Could the simulation change which place a planner considers a priority?
 
@@ -150,7 +152,7 @@ A future evaluation would need to make clear that skipping a report is an accept
 
 ### Assessment of H2
 
-**H2 was not established.** The researcher’s account supports the finding that setup took place while parked and that speech was sometimes delayed. Other safeguards can be inspected directly. The thesis discloses the historical coding discrepancy, retains uncertain labels, leaves delay unknown for unlinked reports and identifies which patterns came from simulated journeys. A complete record showing whether each applicable safeguard was followed during riding and data handling was unavailable. The study could therefore document individual safeguards while leaving overall compliance unverified.
+**H2 was not established.** The hypothesis required documented evidence that each applicable safeguard had been implemented. The thesis withholds raw pilot material, discloses the historical coding discrepancy, retains uncertain labels and leaves delay unknown for unlinked reports. The evidence for preparing equipment while parked and delaying speech came principally from the researcher’s account. The available records supported individual safeguards but could not establish implementation of each safeguard across rides and data handling. Rider workload remained unmeasured, leaving the demands of reporting while riding uncertain.
 
 ## Data limitations and interpretation of the findings
 

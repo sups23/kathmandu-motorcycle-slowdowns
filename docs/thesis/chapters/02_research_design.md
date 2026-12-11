@@ -15,9 +15,9 @@ The study set out to
 ## Research Objectives
 
 1. To compare how published traffic studies used roadside video, GPS tracking and field notes, identifying what each captured about the timing, location and circumstances of a slowdown and what it missed.
-2. To use the review of monitoring methods to select and justify a procedure that records the [cause reported by the rider]{.rider-attribution} alongside the phone’s [movement data]{.movement-record}. This includes identifying safeguards to reduce the risks of speaking while riding.
-3. To develop and refine the procedure on pilot rides, check command capture and GPS continuity, and use a separate simulation to compare [reported causes]{.rider-attribution}, identify where reports recur and estimate delay when the [movement record]{.movement-record} allows.
-4. To report the findings and limitations, document the evidence and gaps for each safeguard, obtain supervisor feedback, revise the thesis in response to that feedback and submit it.
+2. To specify and justify a recording procedure that pairs the [cause reported by the rider]{.rider-attribution} with the phone’s [movement data]{.movement-record} and identifies safeguards for reporting while riding.
+3. To refine the procedure in pilot use, document what the command records and GPS continuity checks establish, and produce separate simulated summaries of [reported causes]{.rider-attribution}, spatial recurrence and delay for linked slowdowns.
+4. To document the findings, limitations and evidence for each safeguard, revise the thesis in response to supervisor feedback and submit it.
 
 ## Contribution and Significance
 

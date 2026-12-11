@@ -50,7 +50,9 @@ The rider experienced the slowdown directly and could report what they thought h
 
 The rider’s intended [spoken cause]{.rider-attribution} was the final attribution for each intentional report. Each report carried one primary label, including `UNKNOWN` when the cause was unclear. Known accidental activations were flagged separately. A slowdown visible only in the GPS record carried no rider attribution. Where a usable GPS reading was available near the time of command acceptance, it located the report on the corridor.
 
-The analysis counted eligible reports by cause. It estimated delay only where the [movement record]{.movement-record} supported a linked slowdown, comparing actual travel time with the time expected at the reference speed for that segment and direction. Each linked slowdown contributed delay once, even when several reports referred to it. Unlinked reports retained their labels and their delay remained unknown. When a linked slowdown crossed a segment boundary, the analysis allocated extra time to the portions in each segment.
+The analysis counted eligible reports by cause. A report could link to a qualifying slowdown onset within three seconds of command acceptance, with a preceding onset preferred. A report could arrive during sustained slowing and still miss the onset window. An unlinked report kept its label and any usable location, and its associated delay remained unknown.
+
+For each linked slowdown, the analysis compared actual travel time with the time expected at the reference speed. This speed was the median of the fastest 20% of eligible GPS speed observations for the same segment and direction. Each linked slowdown contributed delay once, even when several reports referred to it. When a slowdown crossed a segment boundary, the analysis allocated extra time to the portions in each segment. Appendix B gives the full processing rules and worked examples.
 
 > [!note] Counting reports and estimating delay
 > Eligible reports contribute to cause counts. Each linked slowdown contributes to estimated delay once. An unlinked report has unknown delay.
